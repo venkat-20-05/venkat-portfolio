@@ -24,49 +24,62 @@ function App() {
       </nav>
 
       {/* Hero Section */}
-      <section className="hero" id="home">
+    
+<section className="hero" id="home">
+  <div className="hero-content">
+    <div className="availability-badge">
+      <span className="availability-dot"></span>
+      OPEN TO SOFTWARE DEVELOPMENT INTERNSHIPS
+    </div>
 
-        <div className="hero-content">
-          <p className="intro">HELLO, I'M</p>
+    <p className="intro">HELLO, I'M</p>
 
-          <h1>
-            REDDY NAGA
-            <br />
-            <span>VENKATA SAI</span>
-          </h1>
+    <h1>
+      REDDY NAGA
+      <br />
+      <span>VENKATA SAI</span>
+    </h1>
 
-          <h3>
-            Aspiring Software Developer
-          </h3>
+    <h3>
+      Computer Science Student <span>|</span> Aspiring Software Developer
+    </h3>
 
-          <p className="description">
-            Computer Science Engineering student passionate
-            about software development, artificial intelligence
-            and building innovative digital experiences.
-          </p>
+    <p className="description">
+      I build modern web applications and explore AI-powered solutions.
+      Currently strengthening my skills in React, Python and full-stack
+      development while turning ideas into practical projects.
+    </p>
 
-          <div className="hero-buttons">
-            <a href="#projects" className="primary-btn">
-              Explore My Work →
-            </a>
+    <div className="hero-buttons">
+      <a href="#projects" className="primary-btn">
+        Explore My Work →
+      </a>
 
-            <a href="#contact" className="secondary-btn">
-              Contact Me
-            </a>
-          </div>
-        </div>
+      <a href="#contact" className="secondary-btn">
+        Let's Connect
+      </a>
+    </div>
 
-        <div className="hero-visual">
-          <div className="profile-circle">
-  <img
-    src="/images/profile.jpeg"
-    alt="Venkat Reddy - Software Developer"
-  />
-</div>
-          <div className="glow"></div>
-        </div>
+    <div className="hero-socials">
+      <a href="https://github.com/venkat-20-05"
+         target="_blank" rel="noreferrer">GitHub ↗</a>
 
-      </section>
+      <a href="https://linkedin.com/in/reddy-naga-venkata-sai-0a12a1354"
+         target="_blank" rel="noreferrer">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <div className="hero-visual">
+    <div className="profile-circle">
+      <img
+        src="/images/profile.jpeg"
+        alt="Venkat Reddy - Software Developer"
+      />
+    </div>
+    <div className="glow"></div>
+  </div>
+</section>
+
 
 {/* ABOUT SECTION */}
 
